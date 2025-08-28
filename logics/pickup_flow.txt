@@ -1,0 +1,118 @@
+KITAR360 - PICKUP FLOW (SIMPLIFIED SYSTEM)
+============================================
+
+OVERVIEW
+--------
+Simplified pickup system for BioField Industries - food waste recycler
+4 roles: Customer, Operator, Recycler Company (BioField), Admin
+Subscription-based billing model ($40/month for smaller customers)
+
+PICKUP FLOW (for biofield)
+--------------------------
+
+1. CUSTOMER REQUEST
+   - Customer fills out simple form:
+     * Pickup date (calendar picker, ASAP option available)
+     * District selection (required: Brunei-Muara, Belait, Tutong, Temburong)
+     * Mukim selection (required: based on selected district)
+     * Specific address (required: street address, postal code optional)
+        * Interactive map selection (required: select exact location)
+     * Waste type (food waste only)
+     * Estimated amount (small/medium/large bin)
+     * Draft templates available for repeated pickups
+   - System validates and confirms request
+   - Customer picks date, district, and mukim; BioField assigns pickup time
+
+2. RECYCLER COMPANY ASSIGNMENT (BioField)
+   - BioField staff reviews pickup requests
+   - Assigns operators to specific mukims (subdistricts)
+   - Creates a pickup schedule for operators (Who go where and when)
+   - Notifies the customer that an operator has been assigned
+
+3. OPERATOR PICKUP DAY
+   - Operator sees assigned pickups for the day
+   - Views route on simple map
+   - Arrives at location → marks as "arrived"
+   - Notifies the customer that they arrived
+   - Collects waste → marks as "picked up" (NOT completed)
+   - Takes photo if needed
+   - NO weight input - operator just confirms pickup
+
+4. WASTE TRANSPORT TO BIOFIELD
+   - Status: "Picked up" (waste is collected but not processed)
+   - Operator has completed their part
+   - Waste is transported to BioField facility
+
+5. RECYCLER COMPANY PROCESSING (BioField)
+   - BioField staff receives waste at facility
+   - Weighs waste using proper equipment
+   - Records actual weight in platform
+   - Updates status to "completed"
+   - System stores actual processed data
+
+6. MONTHLY BILLING (Subscription-based)
+   - Subscription-based billing - $40/month for smaller customers
+   - Scaling unknown - larger customers pay more
+   - No per-pickup charges
+   - Customer gets final completion notification
+
+STATUS FLOW
+-----------
+Requested → Assigned → In Progress → Picked Up → Completed
+                                    ↓
+                              (Waste at BioField)
+                              ↓
+                              (Recycler weighs & records)
+
+KEY SIMPLIFICATIONS
+------------------
+- No real-time tracking - just status updates
+- No complex routing - simple area-based assignment
+- No emergency pickups - scheduled only
+- No weight requirements from customer - just estimates
+- No per-pickup payments - monthly subscription model
+- Operators don't weigh waste - just confirm pickup
+- Actual weights recorded at BioField facility
+
+DATA STORAGE STRATEGY
+---------------------
+- All pickup data stored in database
+- Weight information recorded but not displayed
+- Statistics and metrics calculated but hidden
+- Future re-enabling possible without data loss
+- Maintains data integrity for future analytics
+
+ROLES & RESPONSIBILITIES
+------------------------
+CUSTOMER:
+- Request pickups
+- View pickup history
+- Manage subscription
+- View map
+
+OPERATOR:
+- View assigned pickups
+- Update pickup status
+- Confirm pickup completion
+- View route on map
+
+RECYCLER COMPANY (BioField):
+- Assign operators to mukims (subdistricts)
+- Manage pickup schedules
+- Weigh and record waste at facility
+- Basic reporting and analytics
+- Customer subscription management
+
+ADMIN:
+- System maintenance
+- User support
+- Platform oversight
+- No operational control
+
+NOTES
+-----
+- Focus on 4 core features: pickup request, payment (subscription), pickup history, integrated map
+- Hide statistics/metrics initially but store all data
+- Simple, mobile-friendly interface for operators
+- Subscription validation before allowing pickup requests
+- Clear separation of responsibilities between roles

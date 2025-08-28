@@ -1,0 +1,3 @@
+- template for customer needs to work, maybe store in database?
+- scheduling, after 4pm not allowed for ASAP, and pickup date for today becomes unavailable
+- notification side for customer for status change ( when it changes to in progress, arrived, and picked up)asdasdawd

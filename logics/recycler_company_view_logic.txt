@@ -1,0 +1,161 @@
+KITAR360 - RECYCLER COMPANY VIEW LOGIC (BIOFIELD STAFF)
+=======================================================
+
+OVERVIEW
+--------
+BioField staff interface for managing waste collection operations
+Focus: Operator assignment, pickup scheduling, waste processing
+Mukim-based area management for precise operations
+
+BRUNEI MUKIM STRUCTURE
+-----------------------
+Total: 38 mukims across 4 districts
+
+BRUNEI-MUARA DISTRICT (17 Mukims):
+├── Berakas A, Berakas B
+├── Burong Pingai Ayer
+├── Gadong A, Gadong B
+├── Kianggeh, Kilanas
+├── Kota Batu, Lumapas
+├── Mentiri, Pangkalan Batu
+├── Peramu, Saba
+├── Sengkurong, Serasa
+├── Sungai Kebun, Sungai Kedayan
+└── Tamoi
+
+BELAIT DISTRICT (8 Mukims):
+├── Bukit Sawat, Kuala Balai
+├── Kuala Belait, Labi
+├── Liang, Melilas
+├── Seria, Sukang
+
+TUTONG DISTRICT (8 Mukims):
+├── Keriam, Kiudang
+├── Lamunin, Pekan Tutong
+├── Rambai, Tanjong Maya
+├── Telisai, Ukong
+
+TEMBURONG DISTRICT (5 Mukims):
+├── Amo, Bangar
+├── Batu Apoi, Bokok
+└── Labu
+
+RECYCLER COMPANY HOMEPAGE
+-------------------------
+├── Today's Operations Summary
+│   ├── Total pickups scheduled: 25
+│   ├── Pickups in progress: 8
+│   ├── Pickups completed: 12
+│   └── Operators on duty: 5
+├── Quick Actions
+│   ├── [REVIEW PICKUP REQUESTS]
+│   ├── [ASSIGN OPERATORS]
+│   ├── [PROCESS WASTE]
+│   └── [VIEW REPORTS]
+
+PICKUP REQUEST MANAGEMENT
+-------------------------
+├── Pending Requests List
+│   ├── Customer, date, location, waste type
+│   ├── Status: Pending Assignment
+│   └── Actions: [ASSIGN] [VIEW DETAILS] [REJECT]
+├── Bulk Assignment Tools
+│   ├── [ASSIGN ALL IN MUKIM] (by subdistrict)
+│   ├── [ASSIGN BY DATE] (by pickup date)
+│   └── [EXPORT REQUESTS] (CSV)
+
+OPERATOR ASSIGNMENT
+-------------------
+├── Available Operators
+│   ├── Name, mukim coverage, status, current location
+│   ├── Pickups assigned and completed
+│   └── Actions: [ASSIGN PICKUP] [VIEW ROUTE] [CONTACT]
+├── Assignment Interface
+│   ├── Drag & drop pickup to operator
+│   ├── Auto-assign by mukim
+│   └── Schedule conflict detection
+
+PICKUP SCHEDULING
+-----------------
+├── Daily Schedule View
+│   ├── Date overview with total pickups
+│   ├── Operator schedules with pickup times
+│   └── [EDIT SCHEDULE] [VIEW ROUTE]
+├── Schedule Tools
+│   ├── [CREATE NEW SCHEDULE]
+│   ├── [COPY PREVIOUS DAY]
+│   └── [OPTIMIZE ROUTES]
+
+WASTE PROCESSING
+----------------
+├── Incoming Waste List
+│   ├── Pickup details, operator, status
+│   ├── Status: Picked Up (in transit)
+│   └── Actions: [RECEIVE] [WEIGH] [PROCESS]
+├── Weighing Interface
+│   ├── Select pickup, input actual weight
+│   ├── Waste type confirmation
+│   └── [RECORD WEIGHT] [UPDATE STATUS]
+
+CUSTOMER SUBSCRIPTION MANAGEMENT
+-------------------------------
+├── Active Subscriptions
+│   ├── Total customers, active, suspended
+│   ├── Customer list with plan, status, usage
+│   └── Actions: [VIEW DETAILS] [SUSPEND] [CANCEL]
+├── Subscription Actions
+│   ├── [ADD NEW CUSTOMER]
+│   ├── [CHANGE PLAN]
+│   └── [EXPORT SUBSCRIPTIONS]
+
+BASIC REPORTING & ANALYTICS
+---------------------------
+├── Operational Reports
+│   ├── Daily, weekly, monthly summaries
+│   ├── Pickups completed, waste collected
+│   └── [VIEW DETAILED REPORT]
+├── Performance Metrics
+│   ├── Operator performance
+│   ├── Customer metrics
+│   ├── Operational efficiency
+│   └── Financial metrics
+
+WORKFLOW RULES
+--------------
+├── Operator Assignment Process
+│   ├── Review requests → Group by mukim → Check availability → Assign
+├── Scheduling Rules
+│   ├── Mukim-based assignment, time-based scheduling
+│   ├── Operator capacity limits, route optimization
+├── Waste Processing Workflow
+│   ├── Receive → Weigh → Record → Process → Complete
+└── Subscription Management
+    ├── Monitor status, track usage, manage billing
+
+KEY FEATURES
+------------
+├── Manage pickup requests (review, assign, schedule)
+├── Assign operators to mukims and pickups
+├── Create and manage daily schedules
+├── Process incoming waste (receive, weigh, record)
+├── Manage customer subscriptions
+├── Generate operational reports
+├── Monitor operator performance
+└── Track business metrics
+
+MUKIM-BASED OPERATIONS
+-----------------------
+├── Precise area management (38 mukims)
+├── Operator-mukim assignment
+├── Mukim-based route optimization
+├── Local area knowledge utilization
+├── Efficient pickup scheduling
+└── Community-focused service delivery
+
+NOTES
+-----
+- Focus on operational efficiency - staff should manage operations quickly
+- Real-time data - always see current status of all operations
+- Bulk operations - handle multiple pickups and assignments efficiently
+- Mobile-responsive - staff can work from office or field
+- Data-driven decisions - clear metrics for business improvement

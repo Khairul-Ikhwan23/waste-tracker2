@@ -1,0 +1,90 @@
+KITAR360 - CUSTOMER VIEW LOGIC
+==============================
+
+OVERVIEW
+--------
+Customer interface for BioField Industries
+Subscription-based model ($40/month)
+
+CUSTOMER HOMEPAGE
+-----------------
+├── Current Pickup Status
+├── [REQUEST NEW PICKUP] button
+├── Pickup History
+└── Subscription Info
+
+REQUEST NEW PICKUP FORM
+-----------------------
+├── Pickup Date (calendar picker, ASAP option)
+├── Location Selection
+│   ├── District Selection (required)
+│   │   ├── Brunei-Muara
+│   │   ├── Belait
+│   │   ├── Tutong
+│   │   └── Temburong
+│   ├── Mukim Selection (required)
+│   │   ├── Based on selected district
+│   │   ├── Shows relevant mukims only
+│   │   └── Example: Gadong A, Gadong B, Kianggeh
+│   ├── Specific Address (required)
+│   │   ├── Street address input
+│   │   ├── Postal code (optional)
+│   │   └── Special instructions (optional)
+│   └── Interactive Map (required)
+│       ├── Select location on map
+│       ├── Auto-detect district/mukim
+│       ├── Validate service area coverage
+│       └── Required for pickup request submission
+├── Waste Type (food waste only)
+├── Estimated Amount (small/medium/large bin)
+├── Draft Templates (for repeated pickups)
+└── Important: BioField assigns pickup time
+
+PICKUP STATUS TRACKING
+----------------------
+├── Requested → Assigned → In Progress → Arrived → Picked Up → Completed
+├── Real-time status updates
+├── Operator contact information
+└── Pickup time assigned by BioField
+
+KEY FEATURES
+------------
+├── Simple pickup requests (5 minutes max)
+├── District and mukim selection (required)
+├── Map-based location confirmation
+├── Template system for repeated pickups
+├── Real-time status tracking
+├── Subscription management
+└── Mobile-optimized interface
+
+DISTRICT & MUKIM SELECTION PROCESS
+----------------------------------
+├── Step 1: Select District
+│   ├── 4 districts available
+│   ├── Shows all districts
+│   └── Required field
+├── Step 2: Select Mukim
+│   ├── Based on selected district
+│   ├── Shows relevant mukims only
+│   ├── Required field
+│   └── Example: Brunei-Muara → Gadong A, Gadong B, Kianggeh
+├── Step 3: Enter Address
+│   ├── Street address (required)
+│   ├── Postal code (optional)
+│   └── Special instructions (optional)
+└── Step 4: Map Location Selection
+    ├── Required location selection on map
+    ├── Auto-detect district/mukim
+    ├── Service area coverage validation
+    └── Must complete before form submission
+
+WORKFLOW RULES
+--------------
+├── Customer picks date only
+├── Customer selects district and mukim (required)
+├── Customer provides specific address
+├── BioField assigns time and operator
+├── Minimum 1 day advance notice
+├── ASAP requests processed within 2 hours
+├── Interactive map for location selection (required)
+└── Mukim-based area coverage and operator assignment

@@ -1,0 +1,147 @@
+KITAR360 - OPERATOR VIEW LOGIC (SIMPLIFIED SYSTEM)
+==================================================
+
+OVERVIEW
+--------
+Simplified operator interface for waste collection operators
+Focus: Easy pickup completion with minimal complexity
+Operators follow BioField's schedule
+
+OPERATOR HOMEPAGE
+-----------------
+
+MAIN DASHBOARD
+├── Current Pickup (Large, Prominent)
+│   ├── "CURRENT PICKUP - 9:00 AM"
+│   ├── Customer: Ahmad Restaurant
+│   ├── Address: Jalan Gadong, BSB
+│   ├── Waste: Food waste (Medium bin)
+│   ├── Pickup time: 9:00 AM (assigned by BioField)
+│   └── [START PICKUP] button
+├── Quick Actions
+│   ├── [ARRIVED] [COMPLETE] [ISSUE]
+│   └── All visible, easy to tap
+├── Next Pickup Preview
+│   ├── "NEXT: Sarah Cafe - 10:30 AM"
+│   └── [VIEW ALL] button
+└── Today's Progress
+    ├── 3/8 completed
+    └── Simple progress bar
+
+PICKUP COMPLETION FLOW
+----------------------
+
+SIMPLE 3-STEP PROCESS:
+├── [START PICKUP] → Status: "In Progress"
+├── [ARRIVED] → Status: "Arrived"
+├── [COMPLETE] → Status: "Picked Up"
+│   └── Next pickup automatically becomes current
+
+STATUS PROGRESSION:
+Requested → Assigned → In Progress → Arrived → Picked Up → Completed
+
+PICKUP LIST VIEW
+----------------
+
+TODAY'S PICKUPS (Time-Based Order)
+├── Pickup #1 - 9:00 AM (CURRENT)
+│   ├── Customer: Ahmad Restaurant
+│   ├── Status: In Progress
+│   └── Actions: [ARRIVED] [COMPLETE] [ISSUE]
+├── Pickup #2 - 10:30 AM (NEXT)
+│   ├── Customer: Sarah Cafe
+│   ├── Status: Assigned
+│   └── Actions: [START PICKUP] (when current is done)
+
+MAP VIEW
+--------
+
+INTERACTIVE MAP
+├── Pickup Markers
+│   ├── 🔴 Pending pickups
+│   ├── 🟡 In Progress pickups
+│   ├── 🟢 Completed pickups
+│   └── 📍 Current location
+├── Route Line
+│   └── Suggested route between pickups
+
+ISSUE REPORTING
+---------------
+
+ISSUE REPORTING (No Skip Function)
+├── Issue Types
+│   ├── Customer not home
+│   ├── Wrong address
+│   ├── Waste not ready
+│   ├── Access denied
+│   └── Other
+├── Issue Form
+│   ├── Select issue type
+│   ├── Description (text input)
+│   ├── Take photo (optional)
+│   └── Submit to BioField
+
+OPERATOR WORKFLOW RULES
+-----------------------
+
+SCHEDULE MANAGEMENT:
+├── BioField sets pickup schedule - operators follow it
+├── Time-based order - earlier times come first
+├── Operators cannot skip or change pickup order
+├── Current pickup is always visible on homepage
+├── Next pickup automatically becomes current when previous is completed
+
+MUKIM ASSIGNMENT:
+├── BioField assigns operators to specific mukims (subdistricts)
+├── Operators handle all pickups in their assigned mukims
+├── No route optimization needed - BioField manages this
+
+PROBLEM HANDLING:
+├── If pickup cannot be completed → use [ISSUE] button
+├── BioField staff reviews issues and decides next steps
+├── Operators cannot reschedule pickups themselves
+
+EXTRA PICKUPS:
+├── If operator finishes early → go to BioField office
+├── Request additional pickups directly from staff
+├── No app-based requests - keep it simple
+
+DESIGN PRINCIPLES
+-----------------
+
+MOBILE-FIRST:
+├── Large touch targets (44px minimum)
+├── Swipe gestures for navigation
+├── Offline capability for poor internet areas
+
+SIMPLE & FAST:
+├── 3 clicks maximum to complete any action
+├── Clear visual feedback for all status changes
+├── Quick access to most common actions
+
+FIELD-READY:
+├── Works in sunlight - high contrast, readable fonts
+├── Glove-friendly - large buttons, simple gestures
+├── One-handed operation - most actions with thumb
+
+KEY FEATURES
+------------
+
+ESSENTIAL FUNCTIONS:
+├── View current pickup (always visible)
+├── Start pickup (begin journey)
+├── Mark arrival (notify customer)
+├── Complete pickup (confirm waste collected)
+├── Report issues (when problems occur)
+├── Take photos (optional documentation)
+├── View map and route
+├── See pickup list and progress
+
+NOTES
+-----
+- Focus on simplicity - operators should complete pickups in 3 taps
+- No skip functionality - maintain BioField's control over schedule
+- Time-based order - operators follow the assigned sequence
+- Issue reporting only - no operator discretion over pickup order
+- Mobile-optimized for field work
+- Clear status progression with automatic pickup advancement
