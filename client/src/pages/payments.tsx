@@ -204,55 +204,6 @@ export default function Payments() {
         {/* Tab Content */}
         {activeTab === 'subscription' && (
           <div className="space-y-6">
-            {/* Current Subscription */}
-            <Card>
-              <CardHeader>
-                <CardTitle className="flex items-center gap-2">
-                  <CreditCard className="w-5 h-5 text-green-600" />
-                  Current Subscription
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                <div className="bg-white border border-gray-200 rounded-lg p-6">
-                  <div className="flex items-center justify-between mb-4">
-                    <div className="flex items-center gap-3">
-                      <h3 className="text-xl font-semibold text-gray-900">Premium Plan</h3>
-                      <Badge className="bg-green-100 text-green-800 border-green-200">
-                        Active
-                      </Badge>
-                    </div>
-                    <div className="text-right">
-                      <p className="text-sm text-gray-600">Monthly Fee</p>
-                      <p className="text-2xl font-bold text-green-600">
-                        ${currentSubscription ? parseFloat(currentSubscription.amount).toFixed(2) : '0.00'}
-                      </p>
-                    </div>
-                  </div>
-                  
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm">
-                    <div>
-                      <span className="font-medium text-gray-600">Start Date:</span>
-                      <p className="text-gray-900">
-                        {currentSubscription ? new Date(currentSubscription.createdAt).toLocaleDateString() : 'N/A'}
-                      </p>
-                    </div>
-                    <div>
-                      <span className="font-medium text-gray-600">Next Billing:</span>
-                      <p className="text-gray-900">
-                        {currentSubscription ? new Date(currentSubscription.dueDate).toLocaleDateString() : 'N/A'}
-                      </p>
-                    </div>
-                    <div>
-                      <span className="font-medium text-gray-600">Status:</span>
-                      <p className="text-gray-900">
-                        {currentSubscription ? currentSubscription.status : 'N/A'}
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
-
             {/* Current Month Bill */}
             <Card>
               <CardHeader>
